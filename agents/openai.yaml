@@ -1,0 +1,4 @@
+interface:
+  display_name: "官网版型配置获取"
+  short_description: "提取官网车型版型配置表，并基于网页截图核对和标注差异"
+  default_prompt: "Use $official-vehicle-trim-config-extraction to extract an official vehicle trim configuration page, verify it against rendered screenshots, and create a checked Excel workbook."
